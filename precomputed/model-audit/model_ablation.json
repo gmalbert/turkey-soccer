@@ -1,11 +1,11 @@
 {
   "source": "data_files/combined_historical_data_with_calculations_new.csv",
   "data_quality": {
-    "rows": 1478,
+    "rows": 1485,
     "invalid_dates": 0,
     "completed_future_rows": 0,
     "earliest_date": "2022-08-05T00:00:00",
-    "latest_date": "2026-11-23T00:00:00",
+    "latest_date": "2026-11-29T00:00:00",
     "duplicate_fixture_rows": 0,
     "duplicate_no_odds_feature_rows": 9
   },
@@ -20,14 +20,14 @@
       "candidate": "class_prior_baseline",
       "feature_count": 0,
       "folds": 3,
-      "test_rows": 702,
+      "test_rows": 708,
       "metrics": {
-        "accuracy": 0.4686609686609687,
-        "log_loss": 1.0604755868875866,
-        "brier_score": 0.6403768268724687,
-        "calibration_error": 0.016407474374719233,
+        "accuracy": 0.4689265536723164,
+        "log_loss": 1.0600933793283018,
+        "brier_score": 0.640175336951921,
+        "calibration_error": 0.016498027385129344,
         "draw_recall": 0.0,
-        "mean_confidence": 0.45225349428624945,
+        "mean_confidence": 0.45242852628718705,
         "decisive_lean_rate": 0.0
       }
     },
@@ -35,45 +35,45 @@
       "candidate": "odds_heavy",
       "feature_count": 176,
       "folds": 3,
-      "test_rows": 702,
+      "test_rows": 708,
       "metrics": {
-        "accuracy": 0.41595441595441596,
-        "log_loss": 1.4391313763541038,
-        "brier_score": 0.7517983551547092,
-        "calibration_error": 0.24977782937038923,
-        "draw_recall": 0.28402366863905326,
-        "mean_confidence": 0.6657322453248051,
-        "decisive_lean_rate": 0.6581196581196581
+        "accuracy": 0.4322033898305085,
+        "log_loss": 1.414101783934784,
+        "brier_score": 0.7338529824140211,
+        "calibration_error": 0.2277794764197617,
+        "draw_recall": 0.2781065088757396,
+        "mean_confidence": 0.6599828662502703,
+        "decisive_lean_rate": 0.6412429378531074
       }
     },
     {
       "candidate": "no_odds",
       "feature_count": 38,
       "folds": 3,
-      "test_rows": 702,
+      "test_rows": 708,
       "metrics": {
-        "accuracy": 0.5142450142450142,
-        "log_loss": 1.0047887415849606,
-        "brier_score": 0.5999298887853793,
-        "calibration_error": 0.0538097954244157,
+        "accuracy": 0.519774011299435,
+        "log_loss": 1.0021398492047389,
+        "brier_score": 0.5981406997069354,
+        "calibration_error": 0.05047699108049459,
         "draw_recall": 0.0650887573964497,
-        "mean_confidence": 0.5441286474485635,
-        "decisive_lean_rate": 0.42450142450142453
+        "mean_confidence": 0.5453220280736951,
+        "decisive_lean_rate": 0.4279661016949153
       }
     },
     {
       "candidate": "poisson",
       "feature_count": 0,
       "folds": 3,
-      "test_rows": 702,
+      "test_rows": 708,
       "metrics": {
-        "accuracy": 0.5313390313390314,
-        "log_loss": 0.9963938284169939,
-        "brier_score": 0.5948546527762884,
-        "calibration_error": 0.038849955469543146,
+        "accuracy": 0.5338983050847458,
+        "log_loss": 0.9947644051714577,
+        "brier_score": 0.593721071011743,
+        "calibration_error": 0.03886935596234816,
         "draw_recall": 0.0,
-        "mean_confidence": 0.5661840392759898,
-        "decisive_lean_rate": 0.5
+        "mean_confidence": 0.5660066072231321,
+        "decisive_lean_rate": 0.4985875706214689
       }
     }
   ]
