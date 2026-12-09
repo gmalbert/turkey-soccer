@@ -42,7 +42,7 @@
         "brier_score": 0.7323116923531844,
         "calibration_error": 0.23802264742681895,
         "draw_recall": 0.20114942528735633,
-        "mean_confidence": 0.658557105935961,
+        "mean_confidence": 0.6585571059359608,
         "decisive_lean_rate": 0.6483825597749648
       }
     },
@@ -54,8 +54,8 @@
       "metrics": {
         "accuracy": 0.5175808720112518,
         "log_loss": 1.0079710036994727,
-        "brier_score": 0.6020306656714423,
-        "calibration_error": 0.05526775771912087,
+        "brier_score": 0.6020306656714424,
+        "calibration_error": 0.05526775771912088,
         "draw_recall": 0.05747126436781609,
         "mean_confidence": 0.5496353565363229,
         "decisive_lean_rate": 0.4317862165963432
