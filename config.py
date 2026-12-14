@@ -3,7 +3,7 @@
 import os
 from dataclasses import replace
 
-from pitch_oracle_core import get_league_config
+from pitch_oracle_core import ThemeConfig, get_league_config
 
 
 # Odds-API.io's real Süper Lig slug ("Turkiye - Super Lig"); "turkey-super-lig"
@@ -94,4 +94,12 @@ LEAGUE_CONFIG = replace(
         "Amed Sportif Faaliyetler": "Amed SFK",
     },
     stadium_coordinates=STADIUM_COORDINATES,
+    theme=ThemeConfig(
+        primary="#c0182b",
+        primary_dark="#7c0e1b",
+        sidebar="#f9eef0",
+        page="#ffffff",
+        border="#e8d8da",
+        muted="#64748b",
+    ),
 )
