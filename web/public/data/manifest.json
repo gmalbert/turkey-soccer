@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T03:01:39.655499+00:00",
-  "source_revision": "12454306d90dbd1dc13af7b7fa00806fdf2ef19d",
+  "generated_at": "2026-12-16T18:08:19.467788+00:00",
+  "source_revision": "308beb2ce7bac322fe5c1b6793e4c731cc16789f",
   "league": {
     "key": "turkey",
     "display_name": "Süper Lig",
@@ -24,8 +24,8 @@
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 53936,
-      "sha256": "394d215a63c070b9450a616e2849e707eae2fa9d519cb63f60b89b104edc0e65"
+      "bytes": 53922,
+      "sha256": "775e4846aff7eab26b34d00237bdaa540f144d4dc115a31ba1fd06d5c38238e7"
     },
     "standings": {
       "url": "/data/standings.json",
@@ -39,13 +39,13 @@
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2446,
-      "sha256": "b933266d2713df2d919c3b71db07c350ab4c3621eb012cea866acb207f9dc5b1"
+      "bytes": 2448,
+      "sha256": "56de29e3f458fe625130c3540120b47291782ae76718e671ffe916a68fd50a98"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 685,
-      "sha256": "51353d255d2a7afd29a9e876d767d42f22edcc7c4eb3f33e96b8bed848a3b2dd"
+      "sha256": "2d473a073784fb534b08cb8c5f2cabc3088680638e0cde7640ff7f7c1048f96e"
     },
     "teams": {
       "url": "/data/teams.json",
