@@ -65,12 +65,12 @@ Temperature,Humidity,WindSpeed,Precipitation,WeatherCondition,WeatherDescription
 25.067501068115234,64.0,6.220129013061523,0.0,Overcast,Overcast,Fenerbahce_2026-09-20,Fenerbahce
 31.231998443603516,11.0,1.8110769987106323,0.0,Clear sky,Clear sky,Amed SFK_2026-09-20,Amed SFK
 29.982500076293945,38.0,4.410215377807617,0.0,Overcast,Overcast,Goztep_2026-09-20,Goztep
-3.0894999504089355,74.0,2.2135941982269287,0.0,Slight snow fall,Slight snow fall,Amed SFK_2026-12-18,Amed SFK
-8.154500007629395,66.0,0.3162277638912201,0.0,Overcast,Overcast,Kasimpasa_2026-12-18,Kasimpasa
-2.696500062942505,79.0,0.10000000149011612,0.0,Fog,Fog,Konyaspor_2026-12-19,Konyaspor
-13.362500190734863,69.0,5.63648796081543,0.0,Overcast,Overcast,Buyuksehyr_2026-12-19,Buyuksehyr
-12.821999549865723,68.0,4.114608287811279,0.0,Overcast,Overcast,Galatasaray_2026-12-19,Galatasaray
-5.326499938964844,73.0,0.6403124332427979,0.0,Overcast,Overcast,Genclerbirligi_2026-12-20,Genclerbirligi
-12.819499969482422,45.0,4.172529220581055,0.0,Overcast,Overcast,Samsunspor_2026-12-20,Samsunspor
-13.805500030517578,74.0,2.6000001430511475,0.0,Overcast,Overcast,Besiktas_2026-12-20,Besiktas
-11.581000328063965,52.0,2.6019222736358643,0.0,Overcast,Overcast,Trabzonspor_2026-12-21,Trabzonspor
+2.3894999027252197,82.0,2.247220277786255,0.0,Slight rain,Slight rain,Amed SFK_2026-12-18,Amed SFK
+7.554500102996826,68.0,0.5,0.0,Overcast,Overcast,Kasimpasa_2026-12-18,Kasimpasa
+2.696500062942505,75.0,0.1414213627576828,0.0,Overcast,Overcast,Konyaspor_2026-12-19,Konyaspor
+13.46250057220459,67.0,5.481788158416748,0.0,Overcast,Overcast,Buyuksehyr_2026-12-19,Buyuksehyr
+12.67199993133545,67.0,4.080441474914551,0.0,Overcast,Overcast,Galatasaray_2026-12-19,Galatasaray
+4.626500129699707,75.0,1.0295629501342773,0.0,Overcast,Overcast,Genclerbirligi_2026-12-20,Genclerbirligi
+13.519500732421875,44.0,4.879549503326416,0.0,Overcast,Overcast,Samsunspor_2026-12-20,Samsunspor
+12.305500030517578,83.0,1.140175461769104,0.0,Overcast,Overcast,Besiktas_2026-12-20,Besiktas
+10.880499839782715,67.0,2.731300115585327,0.0,Overcast,Overcast,Trabzonspor_2026-12-21,Trabzonspor
