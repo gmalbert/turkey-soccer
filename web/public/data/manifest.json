@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T17:00:05.954217+00:00",
-  "source_revision": "4eca1b885e7c261973b7d5b581e0dec64d2c304d",
+  "generated_at": "2026-12-22T15:07:29.244915+00:00",
+  "source_revision": "8c0d46acb92855f294cf9d9875aa4e38e4c1c602",
   "league": {
     "key": "turkey",
     "display_name": "Süper Lig",
@@ -19,33 +19,33 @@
   "pages": {
     "overview": {
       "url": "/data/overview.json",
-      "bytes": 4668,
-      "sha256": "6c22f8943daa9035afb5589b47911a895a1c287740920f103b690f670ea3b02f"
+      "bytes": 4565,
+      "sha256": "456057c7a1d3be473aba23a10c2ec84a9547cc20822fce1186a4eefc23be4a4a"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 45670,
-      "sha256": "824a06455520de48de300f9c3c58e2094c738abc040bdf674d46994ff5f030e4"
+      "bytes": 44620,
+      "sha256": "5815828fd9a2809cffcf71fffd41a8c7dff6fd1706b5a3e295be9306824956fa"
     },
     "standings": {
       "url": "/data/standings.json",
-      "bytes": 3445,
-      "sha256": "591d4352c45d82d77d5a73597dac708d922f850019c45c06dbc2157be444e01c"
+      "bytes": 3447,
+      "sha256": "59b6fd62c4a96b2128e064242e6d1ed7adb2c37cb115532d1d1f91bc01ce0e38"
     },
     "statistics": {
       "url": "/data/statistics.json",
-      "bytes": 790,
-      "sha256": "13cc1bb539c0721457755651a91ec08c64d58599ec8100b27397cea96f75f90f"
+      "bytes": 791,
+      "sha256": "536b0c8d679275cc47c8c2e1831a29930b3b712caf3b28c5e98dca76b40a0643"
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2452,
-      "sha256": "f30d04a53f592b400802a53752da59c400c82947fbd3dd9d255e182d20fb975b"
+      "bytes": 2451,
+      "sha256": "f79f30645377ff73238ad91c8408b54945da721bd594e798e503059051b6cc7f"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 685,
-      "sha256": "88bb7d78a79843af34dc2fc99d4fc79cb72405a9de89d58711f39df4d61a18c9"
+      "sha256": "6554fe6490706295d172c3b541b224ca3dc24cb2f3718102151d17416ef3ab36"
     },
     "teams": {
       "url": "/data/teams.json",
