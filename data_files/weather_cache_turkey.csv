@@ -74,4 +74,6 @@ Temperature,Humidity,WindSpeed,Precipitation,WeatherCondition,WeatherDescription
 13.769500732421875,40.0,4.6754679679870605,0.0,Overcast,Overcast,Samsunspor_2026-12-20,Samsunspor
 14.355500221252441,70.0,3.6249136924743652,0.0,Overcast,Overcast,Besiktas_2026-12-20,Besiktas
 11.030499458312988,63.0,2.773084878921509,0.0,Overcast,Overcast,Trabzonspor_2026-12-21,Trabzonspor
-0.9125000238418579,100.0,4.162931442260742,0.0,Light drizzle,Light drizzle,Gaziantep_2027-01-15,Gaziantep
+4.107500076293945,70.17130279541016,2.7681221961975098,0.0,Overcast,Overcast,Gaziantep_2027-01-15,Gaziantep
+-0.09649991989135742,41.0,0.8246211409568787,0.0,Light drizzle,Light drizzle,Corum_2027-01-16,Corum
+8.167500495910645,72.0,1.2529964447021484,0.0,Overcast,Overcast,Fenerbahce_2027-01-16,Fenerbahce
